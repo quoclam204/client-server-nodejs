@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>LAB01 – Static Server + API</title>
+  <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+  <header>
+    <h1>LAB01 – Client–Server Basics</h1>
+    <p>Nhóm 18 • Port: <code>3000</code></p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Demo API <code>/api/info</code></h2>
+      <button id="btn-info">Lấy thông tin server</button>
+      <div id="result" class="result"></div>
+      <details>
+        <summary>Yêu cầu API</summary>
+        <ul>
+          <li>Custom header: <code>X-Custom-Header</code></li>
+          <li>Trả về: timestamp, hostname, platform, uptime...</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Static Files</h2>
+      <p>Trang này, CSS và JS được phục vụ bởi Express qua <code>express.static()</code>.</p>
+      <ul>
+        <li><a href="/style.css" target="_blank">Xem style.css</a></li>
+        <li><a href="/script.js" target="_blank">Xem script.js</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <small>&copy; 2025 Nhóm 18 – LAB01</small>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>

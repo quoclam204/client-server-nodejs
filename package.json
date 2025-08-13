@@ -1,0 +1,23 @@
+{
+  "name": "lab01-nhom18",
+  "version": "1.0.0",
+  "description": "LAB 01 - Client-Server basics (Static server, HTTP client, Network monitoring)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "client": "node client.js",
+    "monitor": "node monitor.js"
+  },
+  "keywords": [
+    "client-server",
+    "lab01",
+    "express",
+    "http",
+    "https"
+  ],
+  "author": "Nhom 18",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
